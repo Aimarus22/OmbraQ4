@@ -1,50 +1,31 @@
-# Licencias de OmbraQ4
+# Licencia — OmbraQ4: L'ombra del beato regno (`OmbraQ4`)
 
-Este repositorio emplea un esquema de licenciamiento diferenciado por artefacto:
+**Copyright (c) 2026 Aimar Rollán-González**
 
-1. **Código fuente en Python** (`build_ombra.py`): **MIT License**.
-2. **Datasets tabulares FAIR y sombra binaria** (`ombra_cantos.csv`, `ombra_q4.csv`, `ombra_shadow.bin`): **CC0 1.0 Universal (Public Domain Dedication)**.
-3. **Documentación y placa textual** (`README.md`, `ombra_shadow.txt`): **CC BY 4.0**.
-4. **Haiku final** (*En busca de Bice a través de sombras de bits*): **CC BY-NC-ND 4.0**.
+La totalidad de este repositorio —incluyendo el script en Python (`build_ombra.py`), las tablas FAIR (`ombra_cantos.csv` y `ombra_q4.csv`), la placa textual (`ombra_shadow.txt`), la sombra binaria (`ombra_shadow.bin`), el haiku final (*«Largo y escabroso / es el sendero oculto; / mariposa última.»*) y el archivo `README.md`— constituye una obra unitaria e indivisible de arte conceptual y *Code Poetry*. No se distribuye como software utilitario.
 
----
-
-## 1. MIT License (`build_ombra.py`)
-
-Copyright (c) 2026 Aimar Rollán-González
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Toda la obra se publica bajo licencia **Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (`CC BY-NC-ND 4.0`)**.
 
 ---
 
-## 2. CC0 1.0 Universal (`ombra_cantos.csv`, `ombra_q4.csv`, `ombra_shadow.bin`)
+## Términos de la licencia (`CC BY-NC-ND 4.0`)
 
-Dedicados al dominio público bajo **Creative Commons Zero v1.0 Universal (CC0 1.0)**: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+**Usted es libre de:**
+
+* **Compartir** — copiar y redistribuir el material en cualquier medio o formato.
+
+**Bajo los siguientes términos:**
+
+* **Atribución** — Debe dar crédito de manera adecuada (Aimar Rollán-González), brindar un enlace a la licencia e indicar si se han realizado cambios.
+* **NoComercial** — No puede hacer uso del material con propósitos comerciales.
+* **SinDerivadas** — Si remezcla, transforma o crea a partir del material, no podrá difundir el material modificado.
+
+Texto legal completo: <https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.es>
 
 ---
 
-## 3. Creative Commons Attribution 4.0 International (`README.md`, `ombra_shadow.txt`, `ombra_diagram.png`)
+## Exención de garantías y limitación de responsabilidad
 
-Distribuidos bajo **CC BY 4.0** (Aimar Rollán-González, 2026): https://creativecommons.org/licenses/by/4.0/legalcode
+De conformidad con la Sección 5 de la licencia Creative Commons 4.0, esta obra se ofrece exclusivamente como pieza de arte conceptual y literatura electrónica, **«tal cual» (*as-is*) y «según disponibilidad»**, sin garantía de ningún tipo —ni expresa ni implícita— respecto a su funcionamiento, exactitud o idoneidad para un propósito concreto.
 
----
-
-## 4. Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (haiku final)
-
-El haiku final incluido en `README.md` se distribuye bajo **CC BY-NC-ND 4.0** (Aimar Rollán-González, 2026): https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+El autor no asume responsabilidad alguna por daños directos, indirectos, incidentales o derivados del uso de este material. Cualquier ejecución del script o uso técnico de los archivos contenidos en este repositorio corre bajo la exclusiva cuenta y riesgo de quien lo ejecute.
