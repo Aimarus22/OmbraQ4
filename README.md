@@ -1,5 +1,7 @@
 # OmbraQ4 — *L'ombra del beato regno* (*La Divina Commedia* → Q₄)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25847065.svg)](https://doi.org/10.5281/zenodo.25847065)
+
 * **Autor:** Aimar Rollán-González
 * **ORCID:** https://orcid.org/0009-0005-2969-1006
 * **GitHub:** https://github.com/Aimarus22
