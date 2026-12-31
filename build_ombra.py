@@ -12,12 +12,14 @@ su SOMBRA matematica y visual mediante dos operadores deterministas exactos:
        W (M_k^T M_k) W^T = diag( 2^k * C(4 - d, k) ),   k, d in {0, 1, 2, 3, 4}
      Al proyectar el poema sobre la frontera 3D de 8 cubos (k = 3), el proyector
      de sombra P_3 = M_3^+ M_3 conserva exactamente 5 dimensiones (1 + 4) y aniquila
-     irreversiblemente 11 dimensiones (6 + 4 + 1) en ker(M_3) —donde incluso el vertice 1001 cae a un valor negativo (-0,02003),
-     artefacto lineal directo de aplastar 16 dimensiones en 5.
+     irreversiblemente 11 dimensiones (6 + 4 + 1) en ker(M_3) —donde incluso el
+     vertice 1001 cae a un valor negativo (-0,02003), artefacto lineal directo de
+     aplastar 16 dimensiones en 5.
 
   2. Juego del Caos 4D (IFS) sobre el interior [-1, +1]^4 de Q_4 proyectado sobre
-     el plano de Coxeter-Petrie del grupo hiperoctaedrico B_4 (proyeccion octogonal simetrica), produciendo la sombra comprimida del poema sin
-     dibujar jamas el teseracto.
+     el plano de Coxeter-Petrie del grupo hiperoctaedrico B_4 (proyeccion octogonal
+     simetrica), produciendo la sombra comprimida del poema sin dibujar jamas el
+     teseracto.
 
 Genera:
   - ombra_cantos.csv   (100 filas x 19 columnas, formato FAIR UTF-8 LF)
@@ -28,6 +30,12 @@ Genera:
 Uso:
   python3 build_ombra.py pg1012.txt
   python3 build_ombra.py pg1012.txt --verify
+
+Autor conceptual y haiku: Aimar Rollán-González
+Asistencia en codigo: IA generativa (LLM) bajo direccion humana (Human in the loop)
+Repo: https://github.com/Aimarus22/OmbraQ4
+Licencia: CC BY-NC-ND 4.0 (ver LICENSE.md)
+Aviso: Obra de arte conceptual ofrecida "tal cual" (as-is), sin garantias tecnicas.
 """
 
 from __future__ import annotations
